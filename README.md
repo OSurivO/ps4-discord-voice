@@ -20,7 +20,3 @@ No Soundboard, Music, watching other people's shares, overlay, or Go Live captur
 ## Build notes
 
 Sources are in `client/` and `plugin/`. The daemon reuses MIT-licensed modules from geodox/ps5-discord-ng (see `LICENSE` and `docs/CREDITS.md`); those upstream sources and the static dependency prefix (BoringSSL, Opus, libdave, mlspp) are not vendored here, so a from-scratch build needs them plus the PS4 payload SDK and OpenOrbis/GoldHEN SDK for the plugin.
-
-## Findings
-
-Sanitized hardware findings from testing are in `docs/FINDINGS.md`. No logs, tokens, addresses or account data are published.
