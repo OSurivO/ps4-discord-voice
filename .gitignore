@@ -1,0 +1,11 @@
+build/
+deps-prefix/
+toolchain/
+*.elf
+*.prx
+*.bin
+*.o
+*.a
+vault.bin
+*.log
+.env
